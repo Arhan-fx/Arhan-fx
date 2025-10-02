@@ -14,6 +14,8 @@
 - ⚡ Fun fact **I can Airbus a320,30 and Boeing 747-8I**
 
 <h3 align="left">Connect with me:</h3>
+m.arhanop@gmail.com
+mohammadarhan747@gmail.com
 <p align="left">
 </p>
 
