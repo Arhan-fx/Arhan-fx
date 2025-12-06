@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Mohd Arhan</h1>
-<h3 align="center">Welcome to my GitHub! I'm a high schooler with a passion for coding, creativity, and exploring the endless possibilities of technology. Whether it's building fun projects or experimenting with new ideas, I'm always eager to learn and grow as a developer.</h3>
+<h3 align="center">Welcome to my GitHub! I'm a human with a passion for coding, creativity, and exploring the endless possibilities of technology. Whether it's building fun projects or experimenting with new ideas, I'm always eager to learn and grow as a developer.</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arhan-fx&label=Profile%20views&color=0e75b6&style=flat" alt="arhan-fx" /> </p>
 
