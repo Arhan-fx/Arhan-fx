@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arhan-fx&label=Profile%20views&color=0e75b6&style=flat" alt="arhan-fx" /> </p>
 
-- 🌱 I’m currently learning **Python, Rust, GO**
+- 🌱 I’m currently learning **About Life**
 
 - 👨‍💻 All of my projects are available at [https://github.com/Arhan-fx?tab=repositories](https://github.com/Arhan-fx?tab=repositories)
 
@@ -11,7 +11,7 @@
 
 - 📫 How to reach me **m.arhanop@gmail.com**
 
-- ⚡ Fun fact **I can Airbus a320,30 and Boeing 747-8I**
+- ⚡ Fun fact **I can Airbus a320,30 and Boeing 747-8I Just in msfs** 
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
